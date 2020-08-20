@@ -1,0 +1,3 @@
+StoryLine
+
+the peacefull world of qhaandril is suddenly broke when the evil Mechadoors start their invasion on the planet, nidu our hero wont just stand and see they destroy and kill everyone of his kind and start the battle against Mechadoors. walking from his homeplace to his first raid in the night to get hands on some weapons, the story begin....
